@@ -1,0 +1,199 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "userId": 1,
+      "imageUrl": "https://picsum.photos/seed/1/600/400",
+      "caption": "First post! Loving this view.",
+      "likes": 12,
+      "isLiked": false
+    },
+    {
+      "id": 2,
+      "userId": 2,
+      "imageUrl": "https://picsum.photos/seed/2/600/400",
+      "caption": "Coffee and code.",
+      "likes": 18,
+      "isLiked": true
+    },
+    {
+      "id": 3,
+      "userId": 3,
+      "imageUrl": "https://picsum.photos/seed/3/600/400",
+      "caption": "Weekend vibes.",
+      "likes": 7,
+      "isLiked": false
+    },
+    {
+      "id": 4,
+      "userId": 1,
+      "imageUrl": "https://picsum.photos/seed/4/600/400",
+      "caption": "Building cool stuff.",
+      "likes": 30,
+      "isLiked": false
+    },
+    {
+      "id": 5,
+      "userId": 4,
+      "imageUrl": "https://picsum.photos/seed/5/600/400",
+      "caption": "Sky looks amazing today.",
+      "likes": 14,
+      "isLiked": false
+    },
+    {
+      "id": 6,
+      "userId": 2,
+      "imageUrl": "https://picsum.photos/seed/6/600/400",
+      "caption": "Travel diaries.",
+      "likes": 21,
+      "isLiked": true
+    },
+    {
+      "id": 7,
+      "userId": 5,
+      "imageUrl": "https://picsum.photos/seed/7/600/400",
+      "caption": "Nature heals.",
+      "likes": 44,
+      "isLiked": false
+    },
+    {
+      "id": 8,
+      "userId": 3,
+      "imageUrl": "https://picsum.photos/seed/8/600/400",
+      "caption": "Sunset capture.",
+      "likes": 10,
+      "isLiked": false
+    },
+    {
+      "id": 9,
+      "userId": 4,
+      "imageUrl": "https://picsum.photos/seed/9/600/400",
+      "caption": "Work mode on.",
+      "likes": 5,
+      "isLiked": false
+    },
+    {
+      "id": 10,
+      "userId": 5,
+      "imageUrl": "https://picsum.photos/seed/10/600/400",
+      "caption": "Just another happy day.",
+      "likes": 16,
+      "isLiked": false
+    },
+    {
+      "id": 11,
+      "userId": 1,
+      "imageUrl": "https://picsum.photos/seed/11/600/400",
+      "caption": "Testing infinite scroll.",
+      "likes": 9,
+      "isLiked": false
+    },
+    {
+      "id": 12,
+      "userId": 2,
+      "imageUrl": "https://picsum.photos/seed/12/600/400",
+      "caption": "Frontend life.",
+      "likes": 28,
+      "isLiked": false
+    },
+    {
+      "id": 13,
+      "userId": 3,
+      "imageUrl": "https://picsum.photos/seed/13/600/400",
+      "caption": "Aesthetic click.",
+      "likes": 19,
+      "isLiked": false
+    },
+    {
+      "id": 14,
+      "userId": 4,
+      "imageUrl": "https://picsum.photos/seed/14/600/400",
+      "caption": "Late night debugging.",
+      "likes": 11,
+      "isLiked": false
+    },
+    {
+      "id": 15,
+      "userId": 5,
+      "imageUrl": "https://picsum.photos/seed/15/600/400",
+      "caption": "Learning never stops.",
+      "likes": 36,
+      "isLiked": true
+    },
+    {
+      "id": 16,
+      "userId": 1,
+      "imageUrl": "https://picsum.photos/seed/16/600/400",
+      "caption": "Pixel perfect.",
+      "likes": 8,
+      "isLiked": false
+    },
+    {
+      "id": 17,
+      "userId": 2,
+      "imageUrl": "https://picsum.photos/seed/17/600/400",
+      "caption": "React all day.",
+      "likes": 24,
+      "isLiked": false
+    },
+    {
+      "id": 18,
+      "userId": 3,
+      "imageUrl": "https://picsum.photos/seed/18/600/400",
+      "caption": "Scrolling through ideas.",
+      "likes": 13,
+      "isLiked": false
+    },
+    {
+      "id": 19,
+      "userId": 4,
+      "imageUrl": "https://picsum.photos/seed/19/600/400",
+      "caption": "Design matters.",
+      "likes": 20,
+      "isLiked": false
+    },
+    {
+      "id": 20,
+      "userId": 5,
+      "imageUrl": "https://picsum.photos/seed/20/600/400",
+      "caption": "Shipping features.",
+      "likes": 42,
+      "isLiked": false
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "username": "vinay",
+      "avatarUrl": "https://i.pravatar.cc/150?img=1"
+    },
+    {
+      "id": 2,
+      "username": "eswar",
+      "avatarUrl": "https://i.pravatar.cc/150?img=2"
+    },
+    {
+      "id": 3,
+      "username": "praveen",
+      "avatarUrl": "https://i.pravatar.cc/150?img=3"
+    },
+    {
+      "id": 4,
+      "username": "harsha",
+      "avatarUrl": "https://i.pravatar.cc/150?img=4"
+    },
+    {
+      "id": 5,
+      "username": "kiran",
+      "avatarUrl": "https://i.pravatar.cc/150?img=5"
+    }
+  ],
+  "comments": [
+    {
+      "id": 1,
+      "postId": 1,
+      "userId": 2,
+      "text": "Great photo!"
+    }
+  ]
+}

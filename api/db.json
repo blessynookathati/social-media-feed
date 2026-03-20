@@ -1,0 +1,62 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "userId": 1,
+      "imageUrl": "https://picsum.photos/seed/1/600/400",
+      "caption": "First post",
+      "likes": 10,
+      "isLiked": false
+    },
+    {
+      "id": "2",
+      "userId": 2,
+      "imageUrl": "https://picsum.photos/seed/2/600/400",
+      "caption": "Hello world",
+      "likes": 5,
+      "isLiked": false
+    },
+    {
+      "id": "3",
+      "userId": 1,
+      "imageUrl": "https://picsum.photos/seed/3/600/400",
+      "caption": "React project",
+      "likes": 20,
+      "isLiked": true
+    },
+    {
+      "id": "4",
+      "userId": 3,
+      "imageUrl": "https://picsum.photos/seed/4/600/400",
+      "caption": "Nice view",
+      "likes": 15,
+      "isLiked": false
+    },
+    {
+      "id": "5",
+      "userId": 2,
+      "imageUrl": "https://picsum.photos/seed/5/600/400",
+      "caption": "Coding time",
+      "likes": 8,
+      "isLiked": false
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "username": "vinay",
+      "avatarUrl": "https://i.pravatar.cc/150?img=1"
+    },
+    {
+      "id": "2",
+      "username": "eswar",
+      "avatarUrl": "https://i.pravatar.cc/150?img=2"
+    },
+    {
+      "id": "3",
+      "username": "praveen",
+      "avatarUrl": "https://i.pravatar.cc/150?img=3"
+    }
+  ],
+  "comments": []
+}
